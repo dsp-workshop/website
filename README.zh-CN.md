@@ -23,6 +23,7 @@
 
 - [提交问题反馈（Bug Report）](https://github.com/dsp-workshop/website/issues/new?template=bug_report.yml) — 建议附上浏览器版本、截图以及可复现的 `BLUEPRINT:` 蓝图代码。
 - [提交功能建议（Feature Request）](https://github.com/dsp-workshop/website/issues/new?template=feature_request.yml) — 描述您的产线设计场景与期望交互方式。
+- 直接联系邮箱：[contact@dspws.net](mailto:contact@dspws.net)
 
 ## 版权声明
 

@@ -23,6 +23,7 @@ This repository hosts the public documentation, interaction & feature design spe
 
 - [Report a Bug](https://github.com/dsp-workshop/website/issues/new?template=bug_report.yml) — please include browser version, screenshots, and a `BLUEPRINT:` string when possible.
 - [Request a Feature](https://github.com/dsp-workshop/website/issues/new?template=feature_request.yml) — describe your factory design scenario and expected workflow.
+- Direct Contact: [contact@dspws.net](mailto:contact@dspws.net)
 
 ## Disclaimer
 
