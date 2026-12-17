@@ -1,0 +1,26 @@
+name: Bug Report / 问题反馈
+description: Report a bug in DSP Workshop (https://dspws.net) / 反馈戴森工坊设计器的问题
+labels: ["bug"]
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / 环境信息
+      description: Designer version, browser, and OS (auto-filled when opened from About dialog).
+      placeholder: "v0.1.0 / Chrome 13x / Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description / 问题描述
+      description: What happened vs. what you expected?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / 复现步骤
+      description: Please attach screenshots or a BLUEPRINT: string if relevant.
+    validations:
+      required: true

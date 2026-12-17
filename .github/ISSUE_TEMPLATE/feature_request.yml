@@ -1,0 +1,18 @@
+name: Feature Request / 功能建议
+description: Suggest a new feature or UX improvement for DSP Workshop / 为戴森工坊提出新功能或体验建议
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Scenario / 使用场景
+      description: Describe the blueprint design workflow where you need this.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested Solution / 期望效果
+      description: Describe the interaction, tool, or visual behavior you have in mind.
+    validations:
+      required: true
