@@ -76,14 +76,14 @@ English | [简体中文](./features.zh-CN.md)
 | `R` | Rotate 90° (Build/Paste) · Cycle route mode / vertical yaw (Belt) |
 | `Tab` | Splitter A/B/C layout · Vertical belt mode · Batch / tile spacing (`Tab` / `-` `=`) |
 | `G` | Cycle belt auto-crossing (`Auto Over` / `Auto Under` / `Flat`) |
-| `-` / `=` | Belt tilt `±15°` · Sorter roll `±90°` · Drag/tile spacing |
+| `-` / `=` | Belt tilt `±15°` · Sorter roll `±90°` · Extractor fine rotate `±1°` · Drag/tile spacing |
 | `↑` `↓` `←` `→` | Nudge preview / view |
 | `PgUp` / `PgDn` / `Shift + Wheel` | Adjust layer elevation (Belt, Sorter, Addons, pure-transport Paste) |
 | `Middle Click` | Toggle `0.01`-grid precision lock |
 | `0` | Reset height & tilt |
 | `Shift` | Single-axis lock (Belt / Sorter) |
-| `Alt` | Force anchor (Belt / Sorter) |
-| `Ctrl` | Disable snapping (Build / Sorter) · Disable auto-seam (Belt / Paste) |
+| `Alt` | Snap to grid (Resource Extractors) · Force anchor (Belt / Sorter) |
+| `Ctrl` | Disable entity snapping (Build / Sorter) · Disable auto-seam (Belt / Paste) |
 | `Right Click` / `Esc` | Step back / Exit active tool |
 
 ---

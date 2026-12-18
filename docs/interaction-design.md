@@ -25,6 +25,7 @@ A core principle of the designer is **"what you can see is what you can pick or 
 
 ### Facility Placement (`1`–`9` categories)
 - Supports native DSP stacking (Labs up to 15, Depots/Tanks/Splitters up to 8, Logistics Distributor atop Depot with matching yaw), drag-line batch placement with adjustable spacing (`Tab` / `-` `=`), and `Tab` cycling of Splitter layouts `A`/`B`/`C`.
+- Regular facilities always align to integer grid cells (`Ctrl` disables entity snapping only). The 5 resource extractors (Mining Machine, Advanced Mining Machine, Geothermal Power Station, Water Pump, Oil Extractor) default to free fractional positioning (`Alt` snaps to integer grid) and support `±1°` fine rotation via `-`/`=` while `R` remains `90°`.
 - Belt-mounted addons (Traffic Monitor, Spray Coater, Automatic Piler) snap onto compatible belts and support elevation (`PgUp`/`PgDn` or `Shift + Wheel`) and `0.01`-grid precision locking (`Middle Click`).
 - **Logistics Station Spacing Preview**: Minimum spacing rings for PLS/ILS/Advanced Miner appear only while actively holding/previewing a relevant building.
 
