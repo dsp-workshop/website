@@ -24,7 +24,7 @@ A core principle of the designer is **"what you can see is what you can pick or 
 ## 3. Core Editing Tools
 
 ### Facility Placement (`1`–`9` categories)
-- Supports native DSP stacking (Labs up to 15, Depots/Tanks/Splitters up to 8, Logistics Distributor atop Depot with matching yaw), drag-line batch placement with adjustable spacing (`Tab` / `-` `=`), and `Tab` cycling of Splitter layouts `A`/`B`/`C`.
+- Supports native DSP stacking (Labs up to 15, Depots/Tanks/Splitters up to 8, Logistics Distributor atop Depot with matching yaw), default 2D rectangular drag-array placement (up to `15×15`, or single-axis up to `40` while holding `Shift`, including 10-cell grid-stride dragging for Tesla Towers and Wind Turbines) with native DSP `Tab` / `-` `=` spacing (`[-1, 0, 1/3, 1/2, 1, 2, 3, 4]` for standard facilities and `[-2..5]` for grid-stride power facilities), and `Tab` cycling of Splitter layouts `A`/`B`/`C`.
 - Regular facilities always align to integer grid cells (`Ctrl` disables entity snapping only). The 5 resource extractors (Mining Machine, Advanced Mining Machine, Geothermal Power Station, Water Pump, Oil Extractor) default to free fractional positioning (`Alt` snaps to integer grid) and support `±1°` fine rotation via `-`/`=` while `R` remains `90°`.
 - Belt-mounted addons (Traffic Monitor, Spray Coater, Automatic Piler) snap onto compatible belts and support elevation (`PgUp`/`PgDn` or `Shift + Wheel`) and `0.01`-grid precision locking (`Middle Click`).
 - **Logistics Station Spacing Preview**: Minimum spacing rings for PLS/ILS/Advanced Miner appear only while actively holding/previewing a relevant building.
@@ -40,7 +40,7 @@ A core principle of the designer is **"what you can see is what you can pick or 
 
 ### Copy & Batch Paste (`Ctrl+C` / `Ctrl+V`)
 - Copying immediately enters continuous stamp mode with a live 3D ghost preview; pressing `Ctrl+C` again during paste preview copies the module directly as a native `BLUEPRINT:` string.
-- Dragging stamps a tiled array with adjustable spacing (`Tab` / `-` `=`) and unified seam stitching (belt-to-belt seams, T-merges, port/slot bindings, and vertical stack snapping).
+- Dragging stamps a 2D rectangular tiled array by default (capped at `15×15` tiles and `2000` preview buildings; hold `Shift` for single-axis lock up to `25` tiles) with adjustable spacing (`Tab` / `-` `=`) and unified seam stitching (belt-to-belt seams, T-merges, port/slot bindings, and vertical stack snapping).
 - `Ctrl` disables automatic seam merging; pure-transport modules support layer elevation (`PgUp`/`PgDn` or `Shift + Wheel`) and `0.01` precision lock (`Middle Click`).
 
 ## 4. Inspector & Visual Range Overlays

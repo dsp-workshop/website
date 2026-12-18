@@ -17,10 +17,10 @@ English | [简体中文](./features.zh-CN.md)
 
 ### 2. Full 3D Interactive Factory Design (`48` Building Types / `60` Facilities)
 - **Complete Planetary Facility Set**: Logistics, Production, Power, Extraction, Dyson Launching, Combat/Defense, and Holo Beacons.
-- **Facility Placement**: Native stacking (Matrix Labs, Storage Depots, Storage Tanks, Splitters, Logistics Distributors), drag-line batch building with adjustable spacing, and Splitter A/B/C layout cycling.
+- **Facility Placement**: Native stacking (Matrix Labs, Storage Depots, Storage Tanks, Splitters, Logistics Distributors), 2D rectangular or single-axis (`Shift`) drag-array building (including 10-cell grid-stride power poles & wind turbines) with native spacing (`Tab` / `-` `=`, including `1/3` and `1/2` grid gaps), and Splitter A/B/C layout cycling.
 - **Smart Conveyor Belt Routing**: `X→Y`, `Y→X`, and `Direct` routing modes, click-to-click or hold-drag-release placement, single-axis locking, multi-layer elevation, vertical elevator towers, automatic over/under belt crossing, and `±15°` bank tilt.
 - **Sorter Linking**: Click-to-click or hold-drag-release snapping between facility slots and ground or elevated belts with native span/skew validation.
-- **Copy, Tiled Paste & Config Transfer**: Continuous stamping, drag-tiling with adjustable spacing, automatic belt seam / T-merge / port & slot binding stitching, and `<` / `>` configuration copy-paste across facilities.
+- **Copy, Tiled Paste & Config Transfer**: Continuous stamping, 2D rectangular or single-axis (`Shift`) drag-tiling with adjustable spacing, automatic belt seam / T-merge / port & slot binding stitching, and `<` / `>` configuration copy-paste across facilities.
 - **Undo / Redo & History Panel**: Up to `200` incremental edit steps (`Ctrl+Z` / `Ctrl+Y` / `Ctrl+H`).
 
 ### 3. Native Collision, Rule & Latitude Diagnostics
@@ -81,7 +81,7 @@ English | [简体中文](./features.zh-CN.md)
 | `PgUp` / `PgDn` / `Shift + Wheel` | Adjust layer elevation (Belt, Sorter, Addons, pure-transport Paste) |
 | `Middle Click` | Toggle `0.01`-grid precision lock |
 | `0` | Reset height & tilt |
-| `Shift` | Single-axis lock (Belt / Sorter) |
+| `Shift` | Single-axis lock (Build / Paste / Belt / Sorter) |
 | `Alt` | Snap to grid (Resource Extractors) · Force anchor (Belt / Sorter) |
 | `Ctrl` | Disable entity snapping (Build / Sorter) · Disable auto-seam (Belt / Paste) |
 | `Right Click` / `Esc` | Step back / Exit active tool |
