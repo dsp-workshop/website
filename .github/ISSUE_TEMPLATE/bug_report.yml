@@ -6,7 +6,7 @@ body:
     id: environment
     attributes:
       label: Environment / 环境信息
-      description: Designer version, browser, and OS (auto-filled when opened from About dialog).
+      description: Designer version, browser, and OS.
       placeholder: "v0.1.0 / Chrome 13x / Windows 11"
     validations:
       required: true

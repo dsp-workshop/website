@@ -3,6 +3,9 @@ contact_links:
   - name: Launch DSP Workshop / 打开在线设计器
     url: https://dspws.net
     about: Open the browser-based 3D factory & blueprint designer / 打开戴森工坊在线 3D 蓝图设计器
-  - name: Features & Shortcuts Guide / 功能与快捷键文档
+  - name: Features & Shortcuts Guide (English)
+    url: https://github.com/dsp-workshop/website/blob/main/docs/features.md
+    about: Check existing controls and shortcuts before opening a feature request
+  - name: 功能与快捷键文档（简体中文）
     url: https://github.com/dsp-workshop/website/blob/main/docs/features.zh-CN.md
-    about: Check existing controls and shortcuts before opening a feature request / 提建议前可先查阅现有快捷键与功能说明
+    about: 提建议前可先查阅现有快捷键与功能说明
