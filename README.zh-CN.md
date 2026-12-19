@@ -17,7 +17,6 @@
 ## 文档导航
 
 - **功能说明与快捷键指南**：[简体中文](./docs/features.zh-CN.md) · [English](./docs/features.md)
-- **交互与体验设计文档**：[interaction-design.md](./docs/interaction-design.md)
 
 ## 问题反馈与功能建议
 

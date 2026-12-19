@@ -17,7 +17,6 @@ This repository hosts the public documentation, interaction & feature design spe
 ## Documentation
 
 - **Features & Controls**: [English](./docs/features.md) · [简体中文](./docs/features.zh-CN.md)
-- **Interaction & UX Design**: [interaction-design.md](./docs/interaction-design.md)
 
 ## Feedback & Bug Reports
 

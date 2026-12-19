@@ -10,14 +10,15 @@ English | [简体中文](./features.zh-CN.md)
 
 ### 1. Native Blueprint Import, Export & Metadata Manager
 - Paste, upload, or drag-and-drop standard `BLUEPRINT:0` / `BLUEPRINT:1` strings and `.txt` files onto the canvas. Dropping a `.txt` file always opens the Blueprint Manager pre-filled with its contents, whether the canvas is empty or not. Export the full canvas or `Selected Only (N)` (always the full current selection) back into the game.
-- Edit blueprint title, description, cover icon layout (`None (NoIcon)`, `1-1` through `5-2`), cover icons, author, version, creation timestamp, and external attributes without decompressing the payload. Foundations (`BPReformData`) and unsupported facilities stay intact.
+- Edit blueprint title (inline on the top bar or inside the Blueprint Manager), description, cover icon layout (`None (NoIcon)`, `1-1` through `5-2`), cover icons, author, version, creation timestamp, and external attributes without decompressing the payload. Foundations (`BPReformData`) and unsupported facilities stay intact.
 - Paste any external `BLUEPRINT:` string directly onto the canvas with `Ctrl+V` (even on an empty canvas) to enter live 3D ghost preview immediately. You can also use `Paste as Module` in the Blueprint Manager or open it in a fresh tab via `Open as New Blueprint`.
 - Press `Ctrl+C` while in Paste Preview to copy the active preview selection directly as a native DSP `BLUEPRINT:` string.
-- Inspect exact building counts, game version, and byte size inside the Blueprint Manager.
+- Load the built-in 222-building showcase factory (`Load Demo Line`) or open a blank workspace (`New`) from the top-left menu. Loading a new blueprint or demo line on a non-empty canvas opens a fresh browser tab automatically so your current design is never overwritten.
+- **Local in-memory session**: Canvases run purely in your active tab's memory and are **not** auto-saved to browser storage or the cloud (closing or reloading an edited tab prompts for confirmation). Export a `.txt` file or copy the `BLUEPRINT:` string before closing the tab to save your work.
 
 ### 2. Full 3D Interactive Factory Design (`48` Building Types / `60` Facilities)
 - Covers all planetary facilities: logistics, production, power, extraction, Dyson launching, combat/defense, and Holo Beacons.
-- Placement follows native stacking rules for Matrix Labs, Storage Depots, Storage Tanks, Splitters, Automatic Pilers, and Logistics Distributors. Drag-array building supports 2D rectangular fills by default and single-axis lines with `Shift`, including 10-cell grid-stride power poles and wind turbines. Adjust spacing with `Tab` or `-`/`=` (including `1/3` and `1/2` grid gaps), and cycle Splitter A/B/C layouts with `Tab`.
+- Placement follows native stacking rules: Matrix Labs up to `15` layers, Storage Depots, Storage Tanks, and Splitters up to `8` layers, Automatic Pilers uncapped up to planetary build height, and Logistics Distributors atop top-layer Depots. Drag-array building supports 2D rectangular fills by default and single-axis lines with `Shift`, including 10-cell grid-stride power poles and wind turbines. Adjust spacing with `Tab` or `-`/`=` (including `1/3` and `1/2` grid gaps), and cycle Splitter A/B/C layouts with `Tab`.
 - Conveyor belt routing supports `X→Y`, `Y→X`, and `Direct` modes with click-to-click or hold-drag-release placement. It handles single-axis locking, multi-layer elevation, vertical elevator towers, automatic over/under belt crossing, and `±15°` bank tilt.
 - Sorter linking supports click-to-click or hold-drag-release snapping between facility slots and ground or elevated belts, with native span and skew validation.
 - Copy and paste support continuous stamping, 2D rectangular or single-axis (`Shift`) drag-tiling with adjustable spacing, automatic belt seam/T-merge and port/slot stitching, and `<`/`>` config copy-paste across facilities.
@@ -27,13 +28,14 @@ English | [简体中文](./features.zh-CN.md)
 ### 3. Native Collision, Rule & Latitude Diagnostics
 - Validates 3D collider overlap, belt deduplication overlap, ground/stack/depot support, elevation bounds, port and slot conflicts, sorter geometry, EM-Rail Ejector firing clearance, and per-planet caps. Minimum spacing checks cover PLS/ILS, Advanced Miners, EM-Rail Ejectors, Power Nodes, Wind Turbines, Geothermal Stations, Plasma Turrets, Shields, and Battlefield Analysis Bases.
 - Pick the target planetary latitude zone (equatorial `28.8°` through polar zones) in the bottom-right Diagnostics panel. Switch between dynamic per-row latitude checks and worst-case narrowest-band checks to verify both capacity and high-latitude collision safety.
-- `Sorter Disconnect Alerts` are enabled by default; `No Power Coverage Alerts` can be toggled in display settings. Click any diagnostic entry to select and focus the offending building in 3D.
+- `Sorter Disconnect Alerts` are enabled by default; `No Power Coverage Alerts` can be toggled in Display Settings. Click any diagnostic entry to select and focus the offending building in 3D.
 
 ### 4. Detailed Facility Inspector & Visual Overlays
 - Configure recipes (with exact fractional or integer per-second rates), proliferator modes, lab synthesis/research modes, depot and battle-base slot partitions/filters, and splitter input/output priorities. You can also edit traffic monitor flow targets, alarms, and 256-color palettes; PLS/ILS slots, port bindings, and drone/vessel parameters; turret target priorities and groups; and Holo Beacon text, tags, visibility, and colors.
 - Geometry fields (position, rotation, tilt, splitter layout, sorter endpoints) are read-only in the Inspector; make spatial edits directly on the 3D canvas.
 - With multiple buildings selected, click (or press `Tab`) on category chips to filter the active selection, `Ctrl+Click` to select multiple categories, or `Right Click` to exclude one. You can batch-edit settings, reverse belts/sorters (`R`), dismantle (`X`), and view range overlays on the filtered subset.
 - X-Ray mode (`V`) renders building hulls as a single uniform translucent layer with adjustable opacity, so you can inspect and directly select or snap to interior belts, sorters, and ports.
+- Display Settings (via the top-left menu) lets you independently toggle slot/port reference guides, belt/sorter flow animations, facility recipe and belt signal icons, roof facing indicators, building wireframe edges, and disconnect/power alert badges.
 - Switch between 中文 and English, and search items, recipes, and icons by name, Chinese Pinyin/initials, English acronym, or numeric ID.
 
 ---
@@ -47,6 +49,7 @@ English | [简体中文](./features.zh-CN.md)
 | `Middle Drag` | Orbit camera |
 | `Scroll Wheel` | Cursor-anchored smooth zoom (origin-anchored on an empty canvas) |
 | `Q` / `E` | Pitch camera |
+| `Top-Right Compass` | Click compass to snap North; toggle Perspective / Orthographic camera projection |
 | `Home` | Frame full factory |
 | `V` | Toggle X-Ray view |
 | `C` (hold) | Peek interior slot/port guides & occluded transport |
