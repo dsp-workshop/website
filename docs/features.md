@@ -13,7 +13,7 @@ English | [简体中文](./features.zh-CN.md)
 - Edit blueprint title (inline on the top bar or inside the Blueprint Manager), description, cover icon layout (`None (NoIcon)`, `1-1` through `5-2`), cover icons, author, version, creation timestamp, and external attributes without decompressing the payload. Foundations (`BPReformData`) and unsupported facilities stay intact.
 - Paste any external `BLUEPRINT:` string directly onto the canvas with `Ctrl+V` (even on an empty canvas) to enter live 3D ghost preview immediately. You can also use `Paste as Module` in the Blueprint Manager or open it in a fresh tab via `Open as New Blueprint`.
 - Press `Ctrl+C` while in Paste Preview to copy the active preview selection directly as a native DSP `BLUEPRINT:` string.
-- Load the built-in 222-building showcase factory (`Load Demo Line`) or open a blank workspace (`New`) from the top-left menu. Loading a new blueprint or demo line on a non-empty canvas opens a fresh browser tab automatically so your current design is never overwritten.
+- Load the built-in 222-building Electromagnetic Matrix demo line (`Load Demo Line`) or open a blank workspace (`New`) from the top-left menu. Loading a new blueprint or demo line on a non-empty canvas opens a fresh browser tab automatically so your current design is never overwritten.
 - **Local in-memory session**: Canvases run purely in your active tab's memory and are **not** auto-saved to browser storage or the cloud (closing or reloading an edited tab prompts for confirmation). Export a `.txt` file or copy the `BLUEPRINT:` string before closing the tab to save your work.
 
 ### 2. Full 3D Interactive Factory Design (`48` Building Types / `60` Facilities)
